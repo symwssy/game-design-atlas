@@ -1,0 +1,632 @@
+[
+  {
+    "id": "valorant",
+    "slug": "valorant",
+    "title": "无畏契约",
+    "englishTitle": "VALORANT",
+    "categories": [
+      "FPS / TPS"
+    ],
+    "coverImage": "art/valorant.webp",
+    "backgroundImage": "art/valorant.webp",
+    "videoCover": null,
+    "themeColor": "#af5263",
+    "playTime": "2000h+",
+    "playYears": null,
+    "spending": "3000+",
+    "experienceStatus": "2000h+",
+    "summary": "关注战术射击、TTK、枪械手感、地图控制、信息不对称、回合经济、技能与枪法平衡、团队战术协作。",
+    "mechanics": [
+      "战术射击",
+      "TTK",
+      "枪械手感",
+      "地图控制",
+      "信息不对称",
+      "回合经济",
+      "技能与枪法平衡",
+      "团队战术协作"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://valorant-api.com/v1/maps"
+  },
+  {
+    "id": "onmyoji",
+    "slug": "onmyoji",
+    "title": "阴阳师",
+    "englishTitle": "Onmyoji",
+    "categories": [
+      "RPG"
+    ],
+    "coverImage": "art/onmyoji.webp",
+    "backgroundImage": "art/onmyoji.webp",
+    "videoCover": null,
+    "themeColor": "#9983ab",
+    "playTime": null,
+    "playYears": "五年",
+    "spending": null,
+    "experienceStatus": "五年",
+    "summary": "关注式神塑造、抽卡机制、养成曲线、资源规划、阵容搭配、活动设计、长线运营、情感连接。",
+    "mechanics": [
+      "式神塑造",
+      "抽卡机制",
+      "养成曲线",
+      "资源规划",
+      "阵容搭配",
+      "活动设计",
+      "长线运营",
+      "情感连接"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/551170/library_hero.jpg"
+  },
+  {
+    "id": "rivals",
+    "slug": "rivals",
+    "title": "漫威争锋",
+    "englishTitle": "Marvel Rivals",
+    "categories": [
+      "FPS / TPS"
+    ],
+    "coverImage": "art/rivals.webp",
+    "backgroundImage": "art/rivals.webp",
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注英雄射击、英雄职能、阵容搭配、技能协同、团队竞技、战斗可读性。",
+    "mechanics": [
+      "英雄射击",
+      "英雄职能",
+      "阵容搭配",
+      "技能协同",
+      "团队竞技",
+      "战斗可读性"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2767030/header.jpg"
+  },
+  {
+    "id": "honor",
+    "slug": "honor",
+    "title": "王者荣耀",
+    "englishTitle": "Honor of Kings",
+    "categories": [
+      "MOBA"
+    ],
+    "coverImage": "art/honor.webp",
+    "backgroundImage": "art/honor.webp",
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": "1000+",
+    "experienceStatus": "长期体验",
+    "summary": "关注英雄克制、分路节奏、团战切入、资源置换、版本生态、外观付费、社交关系。",
+    "mechanics": [
+      "英雄克制",
+      "分路节奏",
+      "团战切入",
+      "资源置换",
+      "版本生态",
+      "外观付费",
+      "社交关系"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://game.gtimg.cn/images/yxzj/img201606/skin/hero-info/150/150-bigskin-1.jpg"
+  },
+  {
+    "id": "palworld",
+    "slug": "palworld",
+    "title": "幻兽帕鲁",
+    "englishTitle": "Palworld",
+    "categories": [
+      "开放世界",
+      "沙盒建造"
+    ],
+    "coverImage": "art/palworld.webp",
+    "backgroundImage": "art/palworld.webp",
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": "100h+",
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "100h+",
+    "summary": "关注生存建造、资源链、伙伴行为、自动化生产、单机与多人联机。",
+    "mechanics": [
+      "生存建造",
+      "资源链",
+      "伙伴行为",
+      "自动化生产",
+      "单机与多人联机"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/library_hero.jpg"
+  },
+  {
+    "id": "civ",
+    "slug": "civ",
+    "title": "文明系列",
+    "englishTitle": "Civilization",
+    "categories": [
+      "SLG"
+    ],
+    "coverImage": "art/civ.webp",
+    "backgroundImage": "art/civ.webp",
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": "100h",
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "100h",
+    "summary": "关注回合制策略、科技树、资源调度、长短期目标、决策成本。",
+    "mechanics": [
+      "回合制策略",
+      "科技树",
+      "资源调度",
+      "长短期目标",
+      "决策成本"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/library_hero.jpg"
+  },
+  {
+    "id": "balatro",
+    "slug": "balatro",
+    "title": "小丑牌",
+    "englishTitle": "Balatro",
+    "categories": [
+      "策略卡牌"
+    ],
+    "coverImage": "art/balatro.webp",
+    "backgroundImage": "art/balatro.webp",
+    "videoCover": null,
+    "themeColor": "#689996",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注随机性、卡牌构筑、协同机制、成长反馈、数值乘区、风险决策。",
+    "mechanics": [
+      "随机性",
+      "卡牌构筑",
+      "协同机制",
+      "成长反馈",
+      "数值乘区",
+      "风险决策"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2379780/header.jpg"
+  },
+  {
+    "id": "stardew",
+    "slug": "stardew",
+    "title": "星露谷物语",
+    "englishTitle": "Stardew Valley",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/stardew.webp",
+    "backgroundImage": "art/stardew.webp",
+    "videoCover": null,
+    "themeColor": "#689996",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注农场经营、日程安排、时间管理、社区关系、情感体验。",
+    "mechanics": [
+      "农场经营",
+      "日程安排",
+      "时间管理",
+      "社区关系",
+      "情感体验"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/413150/header.jpg"
+  },
+  {
+    "id": "raft",
+    "slug": "raft",
+    "title": "木筏",
+    "englishTitle": "Raft",
+    "categories": [
+      "沙盒建造"
+    ],
+    "coverImage": "art/raft.webp",
+    "backgroundImage": "art/raft.webp",
+    "videoCover": null,
+    "themeColor": "#689996",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注生存压力、资源循环、建造扩张、探索推进、多人合作。",
+    "mechanics": [
+      "生存压力",
+      "资源循环",
+      "建造扩张",
+      "探索推进",
+      "多人合作"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg"
+  },
+  {
+    "id": "frost",
+    "slug": "frost",
+    "title": "冰汽时代",
+    "englishTitle": "Frostpunk",
+    "categories": [
+      "SLG",
+      "模拟经营"
+    ],
+    "coverImage": "art/frost.webp",
+    "backgroundImage": "art/frost.webp",
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注城市经营、生存压力、政策树、道德抉择、资源管理、社会秩序。",
+    "mechanics": [
+      "城市经营",
+      "生存压力",
+      "政策树",
+      "道德抉择",
+      "资源管理",
+      "社会秩序"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/323190/header.jpg"
+  },
+  {
+    "id": "waves",
+    "slug": "waves",
+    "title": "鸣潮",
+    "englishTitle": "Wuthering Waves",
+    "categories": [
+      "RPG",
+      "开放世界"
+    ],
+    "coverImage": null,
+    "backgroundImage": null,
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "开服玩家",
+    "summary": "关注开放世界探索、动作战斗、角色养成、资源循环、地图引导、版本内容。",
+    "mechanics": [
+      "开放世界探索",
+      "动作战斗",
+      "角色养成",
+      "资源循环",
+      "地图引导",
+      "版本内容"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3513350/header.jpg"
+  },
+  {
+    "id": "peace",
+    "slug": "peace",
+    "title": "和平精英",
+    "englishTitle": "",
+    "categories": [
+      "FPS / TPS"
+    ],
+    "coverImage": null,
+    "backgroundImage": null,
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": "两年",
+    "spending": null,
+    "experienceStatus": "两年",
+    "summary": "关注大逃杀、缩圈节奏、资源取舍、风险收益、团队配合。",
+    "mechanics": [
+      "大逃杀",
+      "缩圈节奏",
+      "资源取舍",
+      "风险收益",
+      "团队配合"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": ""
+  },
+  {
+    "id": "afk",
+    "slug": "afk",
+    "title": "剑与远征",
+    "englishTitle": "AFK Arena",
+    "categories": [
+      "RPG"
+    ],
+    "coverImage": null,
+    "backgroundImage": null,
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "开服体验",
+    "summary": "关注放置成长、资源产出、卡牌养成、阵容策略、长线商业化。",
+    "mechanics": [
+      "放置成长",
+      "资源产出",
+      "卡牌养成",
+      "阵容策略",
+      "长线商业化"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": ""
+  },
+  {
+    "id": "starve",
+    "slug": "starve",
+    "title": "饥荒",
+    "englishTitle": "",
+    "categories": [
+      "沙盒建造"
+    ],
+    "coverImage": null,
+    "backgroundImage": null,
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注生存压力、资源调度、季节变化、风险收益、科技解锁。",
+    "mechanics": [
+      "生存压力",
+      "资源调度",
+      "季节变化",
+      "风险收益",
+      "科技解锁"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": ""
+  },
+  {
+    "id": "winds",
+    "slug": "winds",
+    "title": "燕云十六声",
+    "englishTitle": "Where Winds Meet",
+    "categories": [
+      "开放世界"
+    ],
+    "coverImage": null,
+    "backgroundImage": null,
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "关注竞品",
+    "summary": "关注世界观叙事、NPC交互、探索体验。",
+    "mechanics": [
+      "世界观叙事",
+      "NPC交互",
+      "探索体验"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3564740/header.jpg"
+  },
+  {
+    "id": "two",
+    "slug": "two",
+    "title": "双点系列",
+    "englishTitle": "Two Point",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/two.webp",
+    "backgroundImage": "art/two.webp",
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注经营管理、布局优化、人员调度、生产效率、目标分层。",
+    "mechanics": [
+      "经营管理",
+      "布局优化",
+      "人员调度",
+      "生产效率",
+      "目标分层"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/535930/header.jpg"
+  },
+  {
+    "id": "coaster",
+    "slug": "coaster",
+    "title": "过山车之星系列",
+    "englishTitle": "Planet Coaster",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/coaster.webp",
+    "backgroundImage": "art/coaster.webp",
+    "videoCover": null,
+    "themeColor": "#689996",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注游客需求、空间布局、创意建造、游乐园经营。",
+    "mechanics": [
+      "游客需求",
+      "空间布局",
+      "创意建造",
+      "游乐园经营"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/493340/header.jpg"
+  },
+  {
+    "id": "zoo",
+    "slug": "zoo",
+    "title": "动物园之星",
+    "englishTitle": "Planet Zoo",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/zoo.webp",
+    "backgroundImage": "art/zoo.webp",
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注动物需求、生态模拟、游客行为、经营管理。",
+    "mechanics": [
+      "动物需求",
+      "生态模拟",
+      "游客行为",
+      "经营管理"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/703080/header.jpg"
+  },
+  {
+    "id": "school",
+    "slug": "school",
+    "title": "学园构想家",
+    "englishTitle": "Let's School",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/school.webp",
+    "backgroundImage": "art/school.webp",
+    "videoCover": null,
+    "themeColor": "#667fa2",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注学校经营、人员调度、空间布局、教育资源管理。",
+    "mechanics": [
+      "学校经营",
+      "人员调度",
+      "空间布局",
+      "教育资源管理"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1937500/header.jpg"
+  },
+  {
+    "id": "diner",
+    "slug": "diner",
+    "title": "东方夜雀食堂",
+    "englishTitle": "Mystia’s Izakaya",
+    "categories": [
+      "模拟经营"
+    ],
+    "coverImage": "art/diner.webp",
+    "backgroundImage": "art/diner.webp",
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注餐厅经营、顾客需求、资源规划、经营节奏、角色关系。",
+    "mechanics": [
+      "餐厅经营",
+      "顾客需求",
+      "资源规划",
+      "经营节奏",
+      "角色关系"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1584090/header.jpg"
+  },
+  {
+    "id": "dinkum",
+    "slug": "dinkum",
+    "title": "金垦小镇",
+    "englishTitle": "Dinkum",
+    "categories": [
+      "模拟经营",
+      "沙盒建造"
+    ],
+    "coverImage": "art/dinkum.webp",
+    "backgroundImage": "art/dinkum.webp",
+    "videoCover": null,
+    "themeColor": "#799669",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "深度体验",
+    "summary": "关注自由探索、小镇建设、资源生产循环、NPC社交、长期成长目标、动态世界、AI玩法。",
+    "mechanics": [
+      "自由探索",
+      "小镇建设",
+      "资源生产循环",
+      "NPC社交",
+      "长期成长目标",
+      "动态世界",
+      "AI玩法"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1062520/library_hero.jpg"
+  },
+  {
+    "id": "delta",
+    "slug": "delta",
+    "title": "三角洲行动",
+    "englishTitle": "Delta Force",
+    "categories": [
+      "FPS / TPS"
+    ],
+    "coverImage": "art/delta.webp",
+    "backgroundImage": "art/delta.webp",
+    "videoCover": null,
+    "themeColor": "#9a805e",
+    "playTime": null,
+    "playYears": null,
+    "spending": null,
+    "experienceStatus": "已体验",
+    "summary": "关注战术射击、搜打撤、风险收益、装备资源循环、信息博弈、团队协作。",
+    "mechanics": [
+      "战术射击",
+      "搜打撤",
+      "风险收益",
+      "装备资源循环",
+      "信息博弈",
+      "团队协作"
+    ],
+    "articles": [],
+    "aiConcepts": [],
+    "assetSource": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2507950/header.jpg"
+  }
+]

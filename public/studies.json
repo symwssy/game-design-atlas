@@ -1,0 +1,128 @@
+[
+  {
+    "id": "economy",
+    "slug": "economy",
+    "title": "回合经济与团队购买窗口",
+    "gameIds": [
+      "valorant"
+    ],
+    "category": "系统机制拆解",
+    "summary": "同一笔资金，在队友的装备周期发生错位时，价值怎样变化？",
+    "status": "????",
+    "contentPath": "content/economy.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "map",
+    "slug": "map",
+    "title": "地图控制与信息不对称",
+    "gameIds": [
+      "valorant"
+    ],
+    "category": "核心玩法循环",
+    "summary": "如何把一次侦察转化为队伍可以利用的时间窗口？",
+    "status": "????",
+    "contentPath": "content/map.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "shoot",
+    "slug": "shoot",
+    "title": "三种射击玩法的风险单位",
+    "gameIds": [
+      "valorant",
+      "rivals",
+      "delta"
+    ],
+    "category": "横向对比",
+    "summary": "比较一个回合、一场团战与一次撤离所承载的损失。",
+    "status": "????",
+    "contentPath": "content/shoot.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "town",
+    "slug": "town",
+    "title": "自由建设与运营目标",
+    "gameIds": [
+      "dinkum",
+      "stardew",
+      "two"
+    ],
+    "category": "横向对比",
+    "summary": "比较玩家如何决定下一次劳动投入。",
+    "status": "????",
+    "contentPath": "content/town.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "growth",
+    "slug": "growth",
+    "title": "养成价值与资源时钟",
+    "gameIds": [
+      "onmyoji",
+      "waves",
+      "afk"
+    ],
+    "category": "横向对比",
+    "summary": "比较一次养成投入带来的操作、阵容与时间收益。",
+    "status": "????",
+    "contentPath": "content/growth.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "npc",
+    "slug": "npc",
+    "title": "Agent 驱动的可演化 NPC 与动态小镇",
+    "gameIds": [
+      "dinkum"
+    ],
+    "category": "AI 玩法",
+    "summary": "让镇民记住可见的事件，并据此调整行动目标。",
+    "status": "????",
+    "contentPath": "content/npc.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "spirit",
+    "slug": "spirit",
+    "title": "式神记忆与动态情感叙事",
+    "gameIds": [
+      "onmyoji"
+    ],
+    "category": "AI 玩法",
+    "summary": "让个性化回应保留角色动机及主线边界。",
+    "status": "????",
+    "contentPath": "content/spirit.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  },
+  {
+    "id": "review",
+    "slug": "review",
+    "title": "个性化战术复盘 Agent",
+    "gameIds": [
+      "valorant"
+    ],
+    "category": "AI 玩法",
+    "summary": "将赛后决策拆成当时已知信息、可选行动和结果。",
+    "status": "????",
+    "contentPath": "content/review.md",
+    "updatedAt": null,
+    "attachments": [],
+    "sources": []
+  }
+]

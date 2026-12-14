@@ -1,0 +1,29 @@
+{
+  "name": "game-design-atlas",
+  "version": "1.0.0",
+  "description": "",
+  "main": "app.js",
+  "scripts": {
+    "test": "node tests/check.mjs && node tests/touch.mjs",
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build --base=./"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/symwssy/game-design-atlas.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/symwssy/game-design-atlas/issues"
+  },
+  "homepage": "https://github.com/symwssy/game-design-atlas#readme",
+  "dependencies": {
+    "@playwright/test": "^1.66.0",
+    "marked": "^18.4.1",
+    "mermaid": "^12.4.1",
+    "vite": "^8.4.2"
+  }
+}
