@@ -4,9 +4,10 @@
   "description": "",
   "main": "app.js",
   "scripts": {
-    "test": "node tests/check.mjs && node tests/touch.mjs",
+    "test": "node tests/check.mjs && node tests/touch.mjs && node tests/articles.mjs",
     "dev": "vite --host 127.0.0.1",
-    "build": "vite build --base=./"
+    "build": "vite build --base=./",
+    "prebuild": "node tests/content.mjs"
   },
   "repository": {
     "type": "git",
